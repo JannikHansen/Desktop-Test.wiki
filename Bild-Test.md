@@ -3,4 +3,4 @@
 ![alternativer Text](images/BILD-NAME)
 ```
 
-![hier lief was schief](Bilder/Schaltplan.JPG)
+![hier lief was schief]( Desktop-Test/Bilder/Schaltplan.JPG )
